@@ -2,13 +2,13 @@
 
 A modest swimwear store catering to women who seek stylish yet modest swimwear options. The brand focuses on combining fashion-forward designs with modesty values, serving communities where modest dress is important — such as religious Jewish, Muslim, or conservative customers. The store bridges the gap between style and modesty in swimwear.
 
-Source: https://modest-bikini-7e89b78a.zappy5.app
+Source: https://example.com
 
 ---
 
 ## modest bikini set — Modest bikini
 
-URL: https://modest-bikini-7e89b78a.zappy5.app
+URL: https://example.com
 Description: חנות בגדי הים הצנועים המובילה לנשים שרוצות אופנה ללא פשרות. בחרי מבין עשרות דגמי modest bikini set עם עיצובים עדכניים שמכבדים את ערכי הצניעות. קני עכשיו!
 
 modest bikini set — Modest bikini
@@ -505,7 +505,7 @@ modest bikini set — Modest bikini
 
 ## מצאי את המידה המושלמת לך — Modest bikini
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/fit-modesty-guide
+URL: https://example.com/fit-modesty-guide
 Description: המדריך המקיף למידות ולצניעות בבגדי ים: כל מה שצריך לדעת לפני הקנייה. כולל טיפים לבחירת modest bikini tops for big busts ועצות סטיילינג לכל סגנון גוף. גלי עכשיו!
 
 מצאי את המידה המושלמת לך — Modest bikini
@@ -1134,7 +1134,7 @@ Description: המדריך המקיף למידות ולצניעות בבגדי י
 
 ## הסיפור מאחורי המותג שמשנה כללים — Modest bikini
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/about
+URL: https://example.com/about
 Description: הכירי את הצוות שמאחורי Modest bikini — המותג שהוכיח שצניעות וסטייל הולכים יד ביד. אנחנו יצרנו את קולקציית modest bikini set עבור נשים יהודיות, מוסלמיות ושמרניות בכל העולם.
 
 הסיפור מאחורי המותג שמשנה כללים — Modest bikini
@@ -1630,7 +1630,7 @@ Modest Bikini נולדה מתוך הבנה עמוקה של צרכי האישה �
 
 ## דברי איתנו ונמצא לך את הדגם הנכון — Modest bikini
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלה על מידות, משלוח או דגמים מסוימים? צוות Modest bikini זמין עבורך! צרי קשר עוד היום ונעזור לך למצוא את ה-modest bikini tops המושלמים עבורך. נשמח לשמוע ממך!
 
 דברי איתנו ונמצא לך את הדגם הנכון — Modest bikini
@@ -2107,7 +2107,7 @@ Description: יש שאלה על מידות, משלוח או דגמים מסוי�
 
 ## מוצרים
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - Modest bikini
 
 מוצרים - Modest bikini
@@ -2363,7 +2363,7 @@ Description: המוצרים שלנו - Modest bikini
 
 ## עגלת קניות
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - Modest bikini
@@ -2595,7 +2595,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - Modest bikini
@@ -3010,7 +3010,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - Modest bikini
@@ -3249,7 +3249,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - Modest bikini
@@ -3643,7 +3643,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - Modest bikini
@@ -3899,7 +3899,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - Modest bikini
@@ -4184,7 +4184,7 @@ Modest bikini מחויבת לשביעות רצון לקוחותיה. מדיני�
 
 ## פרטי המוצר
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - Modest bikini
 
 פרטי המוצר - Modest bikini
@@ -4418,7 +4418,7 @@ Description: פרטי המוצר - Modest bikini
 
 ## מוצרים
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - Modest bikini
 
 מוצרים - Modest bikini
@@ -4676,7 +4676,7 @@ Description: מוצרים - Modest bikini
 
 ## מדיניות פרטיות
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4952,7 +4952,7 @@ Modest bikini ("החברה", "אנו", "שלנו") מחויבת להגן על פ
 
 ## הצהרת נגישות
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -5237,7 +5237,7 @@ Modest bikini מחויבת להנגיש את השירותים לכלל הציב�
 
 ## תנאי שימוש
 
-URL: https://modest-bikini-7e89b78a.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש

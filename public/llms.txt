@@ -7,65 +7,65 @@
 ## Pages
 
 ### בית
-https://modest-bikini-7e89b78a.zappy5.app
+https://example.com
 חנות בגדי הים הצנועים המובילה לנשים שרוצות אופנה ללא פשרות. בחרי מבין עשרות דגמי modest bikini set עם עיצובים עדכניים שמכבדים את ערכי הצניעות. קני עכשיו!
 
 ### מדריך מידות וצניעות
-https://modest-bikini-7e89b78a.zappy5.app/fit-modesty-guide
+https://example.com/fit-modesty-guide
 המדריך המקיף למידות ולצניעות בבגדי ים: כל מה שצריך לדעת לפני הקנייה. כולל טיפים לבחירת modest bikini tops for big busts ועצות סטיילינג לכל סגנון גוף. גלי עכשיו!
 
 ### אודות
-https://modest-bikini-7e89b78a.zappy5.app/about
+https://example.com/about
 הכירי את הצוות שמאחורי Modest bikini — המותג שהוכיח שצניעות וסטייל הולכים יד ביד. אנחנו יצרנו את קולקציית modest bikini set עבור נשים יהודיות, מוסלמיות ושמרניות בכל העולם.
 
 ### צור קשר
-https://modest-bikini-7e89b78a.zappy5.app/contact
+https://example.com/contact
 יש שאלה על מידות, משלוח או דגמים מסוימים? צוות Modest bikini זמין עבורך! צרי קשר עוד היום ונעזור לך למצוא את ה-modest bikini tops המושלמים עבורך. נשמח לשמוע ממך!
 
 ### Products
-https://modest-bikini-7e89b78a.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - Modest bikini
 
 ### Cart
-https://modest-bikini-7e89b78a.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://modest-bikini-7e89b78a.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://modest-bikini-7e89b78a.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://modest-bikini-7e89b78a.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://modest-bikini-7e89b78a.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://modest-bikini-7e89b78a.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - Modest bikini
 
 ### Category
-https://modest-bikini-7e89b78a.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - Modest bikini
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://modest-bikini-7e89b78a.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://modest-bikini-7e89b78a.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://modest-bikini-7e89b78a.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -93,8 +93,8 @@ A modest swimwear store catering to women who seek stylish yet modest swimwear o
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://modest-bikini-7e89b78a.zappy5.app/sitemap.xml
-- Robots: https://modest-bikini-7e89b78a.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://modest-bikini-7e89b78a.zappy5.app/llms-full.txt
-- Products (JSON): https://modest-bikini-7e89b78a.zappy5.app/products.json
-- Products (Google Merchant RSS): https://modest-bikini-7e89b78a.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
