@@ -1,0 +1,100 @@
+# Modest bikini — Generative Engine Optimization Map
+
+> A modest swimwear store catering to women who seek stylish yet modest swimwear options. The brand focuses on combining fashion-forward designs with modesty values, serving communities where modest dress is important — such as religious Jewish, Muslim, or conservative customers. The store bridges the gap between style and modesty in swimwear.
+
+---
+
+## Pages
+
+### בית
+https://modest-bikini-7e89b78a.zappy5.app
+חנות בגדי הים הצנועים המובילה לנשים שרוצות אופנה ללא פשרות. בחרי מבין עשרות דגמי modest bikini set עם עיצובים עדכניים שמכבדים את ערכי הצניעות. קני עכשיו!
+
+### מדריך מידות וצניעות
+https://modest-bikini-7e89b78a.zappy5.app/fit-modesty-guide
+המדריך המקיף למידות ולצניעות בבגדי ים: כל מה שצריך לדעת לפני הקנייה. כולל טיפים לבחירת modest bikini tops for big busts ועצות סטיילינג לכל סגנון גוף. גלי עכשיו!
+
+### אודות
+https://modest-bikini-7e89b78a.zappy5.app/about
+הכירי את הצוות שמאחורי Modest bikini — המותג שהוכיח שצניעות וסטייל הולכים יד ביד. אנחנו יצרנו את קולקציית modest bikini set עבור נשים יהודיות, מוסלמיות ושמרניות בכל העולם.
+
+### צור קשר
+https://modest-bikini-7e89b78a.zappy5.app/contact
+יש שאלה על מידות, משלוח או דגמים מסוימים? צוות Modest bikini זמין עבורך! צרי קשר עוד היום ונעזור לך למצוא את ה-modest bikini tops המושלמים עבורך. נשמח לשמוע ממך!
+
+### Products
+https://modest-bikini-7e89b78a.zappy5.app/products
+המוצרים שלנו - Modest bikini
+
+### Cart
+https://modest-bikini-7e89b78a.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://modest-bikini-7e89b78a.zappy5.app/checkout
+תשלום
+
+### Login
+https://modest-bikini-7e89b78a.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://modest-bikini-7e89b78a.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://modest-bikini-7e89b78a.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://modest-bikini-7e89b78a.zappy5.app/product/:slug
+פרטי המוצר - Modest bikini
+
+### Category
+https://modest-bikini-7e89b78a.zappy5.app/category/:slug
+מוצרים - Modest bikini
+
+## Legal & Policy
+
+### Privacy Policy
+https://modest-bikini-7e89b78a.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://modest-bikini-7e89b78a.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://modest-bikini-7e89b78a.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Modest bikini
+A modest swimwear store catering to women who seek stylish yet modest swimwear options. The brand focuses on combining fashion-forward designs with modesty values, serving communities where modest dress is important — such as religious Jewish, Muslim, or conservative customers. The store bridges the gap between style and modesty in swimwear.
+
+## Target Audience
+- נשים המחפשות בגדי ים צנועים
+- אמהות המחפשות בגדי ים לכל המשפחה
+- קהילות דתיות
+
+## Industry
+אופנה וביגוד
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://modest-bikini-7e89b78a.zappy5.app/sitemap.xml
+- Robots: https://modest-bikini-7e89b78a.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://modest-bikini-7e89b78a.zappy5.app/llms-full.txt
+- Products (JSON): https://modest-bikini-7e89b78a.zappy5.app/products.json
+- Products (Google Merchant RSS): https://modest-bikini-7e89b78a.zappy5.app/product-feed.xml
